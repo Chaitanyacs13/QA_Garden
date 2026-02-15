@@ -1,0 +1,86 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Global_Nav",
+      "title": "Verify Global Navigation",
+      "url": "https://formy-project.herokuapp.com/form",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/form",
+        "Click the 'link_form_214_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Login_Flow",
+      "title": "Verify Login Flow",
+      "url": "https://formy-project.herokuapp.com/form",
+      "inputs": {
+        "INPUT_FIRST_NAME_108_199": "John Doe",
+        "INPUT_LAST_NAME_108_293": "Doe",
+        "INPUT_JOB_TITLE_108_387": "Software Engineer"
+      },
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/form",
+        "Enter 'John Doe' into the 'input_first_name_108_199' field",
+        "Enter 'Doe' into the 'input_last_name_108_293' field",
+        "Enter 'Software Engineer' into the 'input_job_title_108_387' field",
+        "Click the 'link_button' locator",
+        "Verify URL contains '/thanks'"
+      ],
+      "expected": [
+        "URL contains '/thanks'"
+      ]
+    },
+    {
+      "id": "TC_Radio_Button",
+      "title": "Verify Radio Button",
+      "url": "https://formy-project.herokuapp.com/form",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/form",
+        "Click the 'input_el' locator",
+        "Verify 'input_el' is selected"
+      ],
+      "expected": [
+        "'input_el' is selected"
+      ]
+    },
+    {
+      "id": "TC_Checkbox",
+      "title": "Verify Checkbox",
+      "url": "https://formy-project.herokuapp.com/form",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/form",
+        "Click the 'input_el_108_614' locator",
+        "Verify 'input_el_108_614' is checked"
+      ],
+      "expected": [
+        "'input_el_108_614' is checked"
+      ]
+    },
+    {
+      "id": "TC_Datepicker",
+      "title": "Verify Datepicker",
+      "url": "https://formy-project.herokuapp.com/form",
+      "inputs": {
+        "INPUT_EL_108_831": "12/25/2022"
+      },
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/form",
+        "Enter '12/25/2022' into the 'input_el_108_831' field",
+        "Verify 'input_el_108_831' contains '12/25/2022'"
+      ],
+      "expected": [
+        "'input_el_108_831' contains '12/25/2022'"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/form",
+  "generatedAt": "2026-02-15T14:17:49.127574",
+  "runId": "job_1"
+}

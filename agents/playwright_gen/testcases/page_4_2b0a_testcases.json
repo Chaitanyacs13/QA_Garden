@@ -1,0 +1,205 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Global_Nav",
+      "title": "Verify Global Navigation",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'link_formy_109_8' locator",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Form_Nav",
+      "title": "Verify Form Navigation",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'link_form_214_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Primary_Button",
+      "title": "Verify Primary Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_primary' locator",
+        "Verify 'btn_primary' is visible"
+      ],
+      "expected": [
+        "'btn_primary' is visible"
+      ]
+    },
+    {
+      "id": "TC_Success_Button",
+      "title": "Verify Success Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_success' locator",
+        "Verify 'btn_success' is visible"
+      ],
+      "expected": [
+        "'btn_success' is visible"
+      ]
+    },
+    {
+      "id": "TC_Info_Button",
+      "title": "Verify Info Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_info' locator",
+        "Verify 'btn_info' is visible"
+      ],
+      "expected": [
+        "'btn_info' is visible"
+      ]
+    },
+    {
+      "id": "TC_Warning_Button",
+      "title": "Verify Warning Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_warning' locator",
+        "Verify 'btn_warning' is visible"
+      ],
+      "expected": [
+        "'btn_warning' is visible"
+      ]
+    },
+    {
+      "id": "TC_Danger_Button",
+      "title": "Verify Danger Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_danger' locator",
+        "Verify 'btn_danger' is visible"
+      ],
+      "expected": [
+        "'btn_danger' is visible"
+      ]
+    },
+    {
+      "id": "TC_Link_Button",
+      "title": "Verify Link Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_link' locator",
+        "Verify 'btn_link' is visible"
+      ],
+      "expected": [
+        "'btn_link' is visible"
+      ]
+    },
+    {
+      "id": "TC_Left_Button",
+      "title": "Verify Left Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_left' locator",
+        "Verify 'btn_left' is visible"
+      ],
+      "expected": [
+        "'btn_left' is visible"
+      ]
+    },
+    {
+      "id": "TC_Middle_Button",
+      "title": "Verify Middle Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_middle' locator",
+        "Verify 'btn_middle' is visible"
+      ],
+      "expected": [
+        "'btn_middle' is visible"
+      ]
+    },
+    {
+      "id": "TC_Right_Button",
+      "title": "Verify Right Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_right' locator",
+        "Verify 'btn_right' is visible"
+      ],
+      "expected": [
+        "'btn_right' is visible"
+      ]
+    },
+    {
+      "id": "TC_Dropdown_Button",
+      "title": "Verify Dropdown Button",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_dropdown_180_239' locator",
+        "Verify 'link_dropdown_link_1' is visible"
+      ],
+      "expected": [
+        "'link_dropdown_link_1' is visible"
+      ]
+    },
+    {
+      "id": "TC_Dropdown_Link_1",
+      "title": "Verify Dropdown Link 1",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_dropdown_180_239' locator",
+        "Click the 'link_dropdown_link_1' locator",
+        "Verify URL contains '#'"
+      ],
+      "expected": [
+        "URL contains '#'"
+      ]
+    },
+    {
+      "id": "TC_Dropdown_Link_2",
+      "title": "Verify Dropdown Link 2",
+      "url": "https://formy-project.herokuapp.com/buttons",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/buttons",
+        "Click the 'btn_dropdown_180_239' locator",
+        "Click the 'link_dropdown_link_2' locator",
+        "Verify URL contains '#'"
+      ],
+      "expected": [
+        "URL contains '#'"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/buttons",
+  "generatedAt": "2026-02-15T14:17:49.225901",
+  "runId": "job_1"
+}

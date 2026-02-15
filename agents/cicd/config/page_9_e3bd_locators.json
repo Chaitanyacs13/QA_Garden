@@ -1,0 +1,12 @@
+{
+  "FORMYFORMCOMPONENTS_ENABL": "page.locator('html')",
+  "FORMYFORMCOMPONENTS_ENABL_0_0": "page.locator('body')",
+  "FORMYFORMCOMPONENTS_61_0": "page.locator('nav.navbar.navbar-expand-lg.bg-light')",
+  "LINK_FORMY_77_8": "page.locator('#logo')",
+  "FORMCOMPONENTS_182_23": "page.locator('#navbarNavDropdown')",
+  "FORM_182_23": "page.locator('li.nav-item')",
+  "LINK_FORM_182_23": "page.locator('a.nav-link')",
+  "COMPONENTS_235_23": "page.locator('li.nav-item.dropdown')",
+  "LINK_COMPONENTS_235_23": "page.locator('#navbarDropdownMenuLink')",
+  "HEADING_ENABLED_AND_DISABLED_ELEMENTS_61_111": "page.locator('h1')"
+}

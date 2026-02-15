@@ -1,0 +1,231 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Global_Nav",
+      "title": "Verify Global Navigation",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'FORMY' link",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Form_Components",
+      "title": "Verify Form Components",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Form' link",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Autocomplete",
+      "title": "Verify Autocomplete",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Autocomplete' link",
+        "Verify URL contains '/autocomplete'"
+      ],
+      "expected": [
+        "URL contains '/autocomplete'"
+      ]
+    },
+    {
+      "id": "TC_Buttons",
+      "title": "Verify Buttons",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Buttons' link",
+        "Verify URL contains '/buttons'"
+      ],
+      "expected": [
+        "URL contains '/buttons'"
+      ]
+    },
+    {
+      "id": "TC_Checkbox",
+      "title": "Verify Checkbox",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Checkbox' link",
+        "Verify URL contains '/checkbox'"
+      ],
+      "expected": [
+        "URL contains '/checkbox'"
+      ]
+    },
+    {
+      "id": "TC_Datepicker",
+      "title": "Verify Datepicker",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Datepicker' link",
+        "Verify URL contains '/datepicker'"
+      ],
+      "expected": [
+        "URL contains '/datepicker'"
+      ]
+    },
+    {
+      "id": "TC_Drag_And_Drop",
+      "title": "Verify Drag and Drop",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Drag and Drop' link",
+        "Verify URL contains '/dragdrop'"
+      ],
+      "expected": [
+        "URL contains '/dragdrop'"
+      ]
+    },
+    {
+      "id": "TC_Dropdown",
+      "title": "Verify Dropdown",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Dropdown' link",
+        "Verify URL contains '/dropdown'"
+      ],
+      "expected": [
+        "URL contains '/dropdown'"
+      ]
+    },
+    {
+      "id": "TC_Enabled_And_Disabled_Elements",
+      "title": "Verify Enabled and Disabled Elements",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Enabled and disabled elements' link",
+        "Verify URL contains '/enabled'"
+      ],
+      "expected": [
+        "URL contains '/enabled'"
+      ]
+    },
+    {
+      "id": "TC_File_Upload",
+      "title": "Verify File Upload",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'File Upload' link",
+        "Verify URL contains '/fileupload'"
+      ],
+      "expected": [
+        "URL contains '/fileupload'"
+      ]
+    },
+    {
+      "id": "TC_Key_And_Mouse_Press",
+      "title": "Verify Key and Mouse Press",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Key and Mouse Press' link",
+        "Verify URL contains '/keypress'"
+      ],
+      "expected": [
+        "URL contains '/keypress'"
+      ]
+    },
+    {
+      "id": "TC_Modal",
+      "title": "Verify Modal",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Modal' link",
+        "Verify URL contains '/modal'"
+      ],
+      "expected": [
+        "URL contains '/modal'"
+      ]
+    },
+    {
+      "id": "TC_Page_Scroll",
+      "title": "Verify Page Scroll",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Page Scroll' link",
+        "Verify URL contains '/scroll'"
+      ],
+      "expected": [
+        "URL contains '/scroll'"
+      ]
+    },
+    {
+      "id": "TC_Radio_Button",
+      "title": "Verify Radio Button",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Radio Button' link",
+        "Verify URL contains '/radiobutton'"
+      ],
+      "expected": [
+        "URL contains '/radiobutton'"
+      ]
+    },
+    {
+      "id": "TC_Switch_Window",
+      "title": "Verify Switch Window",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Switch Window' link",
+        "Verify URL contains '/switch-window'"
+      ],
+      "expected": [
+        "URL contains '/switch-window'"
+      ]
+    },
+    {
+      "id": "TC_Complete_Web_Form",
+      "title": "Verify Complete Web Form",
+      "url": "https://formy-project.herokuapp.com/",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/",
+        "Click the 'Complete Web Form' link",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/",
+  "generatedAt": "2026-02-15T14:17:49.085005",
+  "runId": "job_1"
+}

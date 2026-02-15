@@ -1,0 +1,73 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Navigation_1",
+      "title": "Verify navigation to home page",
+      "url": "https://formy-project.herokuapp.com/autocomplete",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/autocomplete",
+        "Click the 'link_formy_109_8' locator"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Navigation_2",
+      "title": "Verify navigation to form page",
+      "url": "https://formy-project.herokuapp.com/autocomplete",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/autocomplete",
+        "Click the 'link_form_214_23' locator"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Autocomplete_1",
+      "title": "Verify autocomplete functionality",
+      "url": "https://formy-project.herokuapp.com/autocomplete",
+      "inputs": {
+        "INPUT_ADDRESS_108_199": "123 Main St"
+      },
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/autocomplete",
+        "Enter '123 Main St' into the 'input_address_108_199' field"
+      ],
+      "expected": [
+        "Autocomplete suggestions are displayed"
+      ]
+    },
+    {
+      "id": "TC_Address_Form_1",
+      "title": "Verify address form functionality",
+      "url": "https://formy-project.herokuapp.com/autocomplete",
+      "inputs": {
+        "INPUT_EL_108_269": "123",
+        "INPUT_EL_108_339": "Main St",
+        "INPUT_EL_108_409": "Anytown",
+        "INPUT_EL_108_479": "CA",
+        "INPUT_EL_108_549": "12345",
+        "INPUT_EL_108_619": "USA"
+      },
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/autocomplete",
+        "Enter '123' into the 'input_el_108_269' field",
+        "Enter 'Main St' into the 'input_el_108_339' field",
+        "Enter 'Anytown' into the 'input_el_108_409' field",
+        "Enter 'CA' into the 'input_el_108_479' field",
+        "Enter '12345' into the 'input_el_108_549' field",
+        "Enter 'USA' into the 'input_el_108_619' field"
+      ],
+      "expected": [
+        "Address form is filled out correctly"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/autocomplete",
+  "generatedAt": "2026-02-15T14:17:49.206352",
+  "runId": "job_1"
+}

@@ -1,0 +1,46 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Navigation_1",
+      "title": "Verify Navigation to Home Page",
+      "url": "https://formy-project.herokuapp.com/dropdown",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dropdown",
+        "Click the 'link_formy_109_8' locator"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Navigation_2",
+      "title": "Verify Navigation to Form Page",
+      "url": "https://formy-project.herokuapp.com/dropdown",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dropdown",
+        "Click the 'link_form_214_23' locator"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Dropdown_1",
+      "title": "Verify Dropdown Button",
+      "url": "https://formy-project.herokuapp.com/dropdown",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dropdown",
+        "Click the 'btn_dropdown_button_93_191' locator"
+      ],
+      "expected": [
+        "Dropdown menu is visible"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/dropdown",
+  "generatedAt": "2026-02-15T14:17:49.399187",
+  "runId": "job_1"
+}

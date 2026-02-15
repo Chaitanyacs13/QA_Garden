@@ -1,0 +1,48 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Navigation_1",
+      "title": "Verify Navigation to Home Page",
+      "url": "https://formy-project.herokuapp.com/dragdrop",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dragdrop",
+        "Click the 'link_formy_109_8' locator",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Navigation_2",
+      "title": "Verify Navigation to Form Page",
+      "url": "https://formy-project.herokuapp.com/dragdrop",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dragdrop",
+        "Click the 'link_form_217_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Drag_Drop_1",
+      "title": "Verify Drag and Drop Functionality",
+      "url": "https://formy-project.herokuapp.com/dragdrop",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/dragdrop",
+        "Verify 'drop_here' locator is visible"
+      ],
+      "expected": [
+        "'drop_here' locator is visible"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/dragdrop",
+  "generatedAt": "2026-02-15T14:17:49.384258",
+  "runId": "job_1"
+}

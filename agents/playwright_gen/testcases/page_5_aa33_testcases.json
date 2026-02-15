@@ -1,0 +1,55 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Navigation_1",
+      "title": "Verify Navigation Links",
+      "url": "https://formy-project.herokuapp.com/checkbox",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/checkbox",
+        "Click the 'link_form_214_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Checkbox_Interactions_1",
+      "title": "Verify Checkbox Interactions",
+      "url": "https://formy-project.herokuapp.com/checkbox",
+      "inputs": {
+        "INPUT_EL_93_172": "true",
+        "INPUT_EL_93_220": "true",
+        "INPUT_EL_93_268": "true"
+      },
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/checkbox",
+        "Check the 'input_el_93_172' checkbox",
+        "Check the 'input_el_93_220' checkbox",
+        "Check the 'input_el_93_268' checkbox"
+      ],
+      "expected": [
+        "All checkboxes are checked"
+      ]
+    },
+    {
+      "id": "TC_Navigation_Dropdown_1",
+      "title": "Verify Navigation Dropdown Links",
+      "url": "https://formy-project.herokuapp.com/checkbox",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/checkbox",
+        "Click the 'link_components_266_23' locator",
+        "Click the 'link_autocomplete_267_74' locator",
+        "Verify URL contains '/autocomplete'"
+      ],
+      "expected": [
+        "URL contains '/autocomplete'"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/checkbox",
+  "generatedAt": "2026-02-15T14:17:49.360868",
+  "runId": "job_1"
+}

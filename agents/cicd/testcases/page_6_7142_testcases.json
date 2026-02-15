@@ -1,0 +1,49 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Global_Nav_1",
+      "title": "Verify FORMY link navigation",
+      "url": "https://formy-project.herokuapp.com/datepicker",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/datepicker",
+        "Click the 'link_formy_109_8' locator",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Navbar_Form_2",
+      "title": "Verify Form link navigation",
+      "url": "https://formy-project.herokuapp.com/datepicker",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/datepicker",
+        "Click the 'link_form_214_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Navbar_Components_3",
+      "title": "Verify Components link navigation",
+      "url": "https://formy-project.herokuapp.com/datepicker",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/datepicker",
+        "Click the 'link_components_266_23' locator",
+        "Verify dropdown menu is visible"
+      ],
+      "expected": [
+        "Dropdown menu is visible"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/datepicker",
+  "generatedAt": "2026-02-15T14:17:49.373907",
+  "runId": "job_1"
+}

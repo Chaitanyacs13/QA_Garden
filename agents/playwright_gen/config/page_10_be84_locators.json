@@ -1,0 +1,20 @@
+{
+  "FORMYFORMCOMPONENTS_FILE": "page.locator('html')",
+  "FORMYFORMCOMPONENTS_FILE_0_0": "page.locator('body')",
+  "FORMYFORMCOMPONENTS_FILE_78_0": "page.locator('div.container')",
+  "FORMYFORMCOMPONENTS_93_0": "page.locator('nav.navbar.navbar-expand-lg.bg-light')",
+  "LINK_FORMY_109_8": "page.locator('#logo')",
+  "FORMCOMPONENTS_214_23": "page.locator('#navbarNavDropdown')",
+  "FORM_214_23": "page.locator('li.nav-item')",
+  "LINK_FORM_214_23": "page.locator('a.nav-link')",
+  "COMPONENTS_266_23": "page.locator('li.nav-item.dropdown')",
+  "LINK_COMPONENTS_266_23": "page.locator('#navbarDropdownMenuLink')",
+  "HEADING_FILE_UPLOAD_93_111": "page.locator('h1')",
+  "CHOOSERESET": "page.locator('form')",
+  "CHOOSERESET_93_167": "page.locator('div.form-group')",
+  "CHOOSERESET_93_194": "page.locator('div.input-group.input-file')",
+  "CHOOSE": "page.locator('span.input-group-btn')",
+  "BTN_CHOOSE_93_194": "page.locator('button.btn.btn-secondary.btn-choose')",
+  "RESET": "page.locator('span.input-group-btn')",
+  "BTN_RESET_541_194": "page.locator('button.btn.btn-warning.btn-reset')"
+}

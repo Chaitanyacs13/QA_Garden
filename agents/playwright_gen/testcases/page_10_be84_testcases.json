@@ -1,0 +1,63 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Global_Nav_1",
+      "title": "Verify Navigation to Home Page",
+      "url": "https://formy-project.herokuapp.com/fileupload",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/fileupload",
+        "Click the 'link_formy_109_8' locator",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    },
+    {
+      "id": "TC_Nav_Form_2",
+      "title": "Verify Navigation to Form Page",
+      "url": "https://formy-project.herokuapp.com/fileupload",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/fileupload",
+        "Click the 'link_form_214_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_File_Upload_3",
+      "title": "Verify File Upload Functionality",
+      "url": "https://formy-project.herokuapp.com/fileupload",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/fileupload",
+        "Click the 'btn_choose_93_194' locator",
+        "Verify file upload dialog is opened"
+      ],
+      "expected": [
+        "File upload dialog is opened"
+      ]
+    },
+    {
+      "id": "TC_Reset_Button_4",
+      "title": "Verify Reset Button Functionality",
+      "url": "https://formy-project.herokuapp.com/fileupload",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/fileupload",
+        "Click the 'btn_reset_541_194' locator",
+        "Verify file upload field is reset"
+      ],
+      "expected": [
+        "File upload field is reset"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/fileupload",
+  "generatedAt": "2026-02-15T14:17:49.108298",
+  "runId": "job_1"
+}

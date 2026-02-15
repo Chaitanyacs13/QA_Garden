@@ -1,0 +1,49 @@
+{
+  "testCases": [
+    {
+      "id": "TC_Navbar_Form",
+      "title": "Verify Form link in Navbar",
+      "url": "https://formy-project.herokuapp.com/enabled",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/enabled",
+        "Click the 'link_form_182_23' locator",
+        "Verify URL contains '/form'"
+      ],
+      "expected": [
+        "URL contains '/form'"
+      ]
+    },
+    {
+      "id": "TC_Navbar_Components",
+      "title": "Verify Components link in Navbar",
+      "url": "https://formy-project.herokuapp.com/enabled",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/enabled",
+        "Click the 'link_components_235_23' locator",
+        "Verify the 'link_components_235_23' dropdown is visible"
+      ],
+      "expected": [
+        "The 'link_components_235_23' dropdown is visible"
+      ]
+    },
+    {
+      "id": "TC_Formy_Logo",
+      "title": "Verify FORMY logo link",
+      "url": "https://formy-project.herokuapp.com/enabled",
+      "inputs": {},
+      "steps": [
+        "Navigate to https://formy-project.herokuapp.com/enabled",
+        "Click the 'link_formy_77_8' locator",
+        "Verify URL contains '/'"
+      ],
+      "expected": [
+        "URL contains '/'"
+      ]
+    }
+  ],
+  "url": "https://formy-project.herokuapp.com/enabled",
+  "generatedAt": "2026-02-15T13:09:18.366928",
+  "runId": "job_1"
+}

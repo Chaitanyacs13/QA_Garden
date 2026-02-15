@@ -1,0 +1,15 @@
+# Page URLs for Playwright tests
+BASE_URL = "https://formy-project.herokuapp.com/"
+
+PAGE_10_BE84_URL = "https://formy-project.herokuapp.com/fileupload"
+PAGE_1_CDBD_URL = "https://formy-project.herokuapp.com/"
+PAGE_2_F871_URL = "https://formy-project.herokuapp.com/form"
+PAGE_3_9DDB_URL = "https://formy-project.herokuapp.com/autocomplete"
+PAGE_4_2B0A_URL = "https://formy-project.herokuapp.com/buttons"
+PAGE_5_AA33_URL = "https://formy-project.herokuapp.com/checkbox"
+PAGE_6_7142_URL = "https://formy-project.herokuapp.com/datepicker"
+PAGE_7_181A_URL = "https://formy-project.herokuapp.com/dragdrop"
+PAGE_8_2F35_URL = "https://formy-project.herokuapp.com/dropdown"
+LOGIN_URL = "https://formy-project.herokuapp.com/"
+SIGNUP_URL = "https://formy-project.herokuapp.com/"
+WELCOME_URL = "https://formy-project.herokuapp.com/"
